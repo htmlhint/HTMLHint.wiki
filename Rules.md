@@ -1,8 +1,10 @@
 ## Standard
 
-* **tagname-lowercase**
+* Rule ID: `tagname-lowercase`
     
     Tagname must be lowercase.
+    
+    Level: `error`
     
     good:
     
@@ -12,9 +14,11 @@
     
         <SPAN><BR>
     
-* **attr-lowercase**
+* Rule ID: `attr-lowercase`
 
     Attribute name must be lowercase.
+    
+    Level: `error`
     
     good:
     
@@ -24,9 +28,11 @@
     
         <img SRC="test.png" ALT="test">
     
-* **attr-value-double-quotes**
+* Rule ID: `attr-value-double-quotes`
 
     Attribute value must closed by double quotes.
+    
+    Level: `error`
     
     good:
     
@@ -36,9 +42,11 @@
     
         <a href='' title='abc'>
     
-* **attr-value-not-empty**
+* Rule ID: `attr-value-not-empty`
 
     Attribute must set value.
+    
+    Level: `warning`
     
     good:
     
@@ -48,9 +56,11 @@
     
         <input type="button" disabled>
         
-* **doctype-first**
+* Rule ID: `doctype-first`
 
     Doctype must be first.
+    
+    Level: `error`
     
     good:
     
@@ -60,9 +70,11 @@
     
         <!--comment--><!DOCTYPE HTML><html>
         
-* **tag-pair**
+* Rule ID: `tag-pair`
 
     Tag must be paired.
+    
+    Level: `error`
     
     good:
     
@@ -73,9 +85,11 @@
         <ul><li></ul>
         <ul></li></ul>
         
-* **tag-self-close**
+* Rule ID: `tag-self-close`
     
     The empty tag must closed by self.
+    
+    Level: `warning`
     
     good:
     
@@ -85,9 +99,11 @@
     
         <br>
         
-* **spec-char-escape**
+* Rule ID: `spec-char-escape`
 
     Special characters must be escaped.
+    
+    Level: `error`
     
     good:
     
@@ -99,9 +115,11 @@
 
 ## Performance
 
-* **head-script-disabled**
+* Rule ID: `head-script-disabled`
 
     The script tag can not be used in head.
+    
+    Level: `warning`
     
     good:
     
@@ -113,9 +131,11 @@
         
 ## Accessibility
 
-* **img-alt-require**
+* Rule ID: `img-alt-require`
 
     Alt of img tag must be set value.
+    
+    Level: `warning`
     
     good:
     
@@ -127,17 +147,21 @@
         
 ## Specification
 
-* **doctype-html5**
+* Rule ID: `doctype-html5`
 
     Doctype must be html5.
+    
+    Level: `warning`
     
     good:
     
         <!DOCTYPE HTML><html>
         
-* **id-class-value**
+* Rule ID: `id-class-value`
     
     Id and class value must meet some rules: underline, dash, hump.
+    
+    Level: `warning`
     
     good:
     
@@ -146,9 +170,11 @@
         hump: <div id="aaaBbb">
 
         
-* **style-disabled**
+* Rule ID: `style-disabled`
 
     Style tag can not be use.
+    
+    Level: `warning`
     
     bad:
     
