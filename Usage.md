@@ -1,3 +1,5 @@
+You can learn how to use HTMLHint here.
+
 Install
 ===================
 
