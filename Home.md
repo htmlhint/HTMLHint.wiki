@@ -2,6 +2,10 @@
 
 Learn more about HTMLHint.
 
+## [[Install]]
+
+How to install HTMLHint.
+
 ## [[Rules]]
 
 All about rules with HTMLHint.
