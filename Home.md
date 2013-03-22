@@ -2,7 +2,7 @@
 
 Learn more about HTMLHint.
 
-## [[Install]]
+## [[Usage]]
 
 How to install HTMLHint.
 
