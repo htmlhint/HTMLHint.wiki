@@ -8,6 +8,7 @@
 * [[tag-pair]]
 * [[tag-self-close]]
 * [[spec-char-escape]]
+* [[id-unique]]
 
 ## Performance
 
