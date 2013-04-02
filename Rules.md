@@ -23,3 +23,8 @@
 * [[doctype-html5]]
 * [[id-class-value]]
 * [[style-disabled]]
+
+## Other
+
+* [[csslint]]
+* [[jshint]]
