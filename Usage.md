@@ -28,13 +28,23 @@ If rules is undefined, it will use default ruleset:
         'attr-value-double-quotes': true,
         'doctype-first': true,
         'tag-pair': true,
-        'spec-char-escape': true
+        'spec-char-escape': true,
+        'id-unique': true
     }
 
 1. With nodejs
 
         var HTMLHint  = require("htmlhint").HTMLHint;
         var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
+
+    in cli:
+    
+        help: htmlhint -h
+        lint file: htmlhint test.html
+        lint directory: htmlhint test
+        lint cur directory: htmlhint
+        spec rule: htmlhint -r tag-pair,id-class-value=underline test.html
+        lint with config(default for .htmlhintrc): htmlhint -c .htmlhintrc test.html
 
 2. With browser
 
