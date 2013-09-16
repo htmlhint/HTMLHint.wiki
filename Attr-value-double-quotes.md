@@ -10,4 +10,4 @@ good:
     
 bad:
 
-    <a href='' title='abc'>
+    <a href='' title=abc>
