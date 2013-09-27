@@ -9,6 +9,7 @@
 * [[tag-self-close]]
 * [[spec-char-escape]]
 * [[id-unique]]
+* [[src-not-empty]]
 
 ## Performance
 
