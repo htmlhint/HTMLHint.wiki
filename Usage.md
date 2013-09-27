@@ -29,7 +29,8 @@ If rules is undefined, it will use default ruleset:
         'doctype-first': true,
         'tag-pair': true,
         'spec-char-escape': true,
-        'id-unique': true
+        'id-unique': true,
+        'src-not-empty': true
     }
 
 1. With nodejs
