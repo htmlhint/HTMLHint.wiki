@@ -2,11 +2,13 @@ Rule ID: `src-not-empty`
 
 Src of img(script,link) must set value.
 
+Emtpy of src will visit current page twice.
+
 Level: `error`
 
 good:
 
-    <img src="test.png" />
+	<img src="test.png" />
 	<script src="test.js"></script>
 	<link href="test.css" type="text/css" />
 	<embed src="test.swf">
@@ -16,7 +18,6 @@ good:
     
 bad:
 
-    <img src="" />
 	<img src />
 	<script src=""></script>
 	<script src></script>
