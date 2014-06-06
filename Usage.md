@@ -34,7 +34,7 @@ If rules is undefined, it will use default ruleset:
 }
 ````
 
-1. With Node:
+#### With Node:
 ````js
 var HTMLHint  = require("htmlhint").HTMLHint;
 var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
@@ -48,7 +48,7 @@ lint cur directory: htmlhint
 spec rule: htmlhint -r tag-pair,id-class-value=underline test.html
 lint with config(default for .htmlhintrc): htmlhint -c .htmlhintrc test.html
 ````
-2. In the browser:
+#### In the browser:
 ````html
 <script type="text/javascript" src="htmlhint.js"></script>
 <script type="text/javascript">
