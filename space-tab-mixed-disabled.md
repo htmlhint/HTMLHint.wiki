@@ -13,3 +13,5 @@ bad:
 
 			 <img src="tab_before_space.png" />
 	   	<img src="space_before_tab.png" />
+
+Tip: github will replace tab to space, read md file to read raw code.
