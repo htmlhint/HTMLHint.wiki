@@ -4,6 +4,7 @@
 * [[attr-lowercase]]
 * [[attr-value-double-quotes]]
 * [[attr-value-not-empty]]
+* [[attr-no-duplication]]
 * [[doctype-first]]
 * [[tag-pair]]
 * [[tag-self-close]]
@@ -24,6 +25,9 @@
 * [[doctype-html5]]
 * [[id-class-value]]
 * [[style-disabled]]
+* [[space-tab-mixed-disabled]]
+* [[id-class-ad-disabled]]
+* [[href-abs-or-rel]]
 
 ## Other
 
