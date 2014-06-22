@@ -28,6 +28,7 @@
 * [[space-tab-mixed-disabled]]
 * [[id-class-ad-disabled]]
 * [[href-abs-or-rel]]
+* [[attr-unsafe-chars]]
 
 ## Other
 
