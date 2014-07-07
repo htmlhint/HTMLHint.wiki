@@ -41,14 +41,14 @@ var HTMLHint  = require("htmlhint").HTMLHint;
 var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
 ````
 through the CLI:
-````    
-help: htmlhint -h
-lint file: htmlhint test.html
-lint directory: htmlhint test
-lint cur directory: htmlhint
-spec rule: htmlhint -r tag-pair,id-class-value=underline test.html
-lint with config(default for .htmlhintrc): htmlhint -c .htmlhintrc test.html
-````
+   
+1. **help**: `htmlhint -h`
+2. **lint file**: `htmlhint test.html`
+3. **lint directory**: `htmlhint test`
+4. **lint cur directory**: `htmlhint`
+5. **spec rule**: `htmlhint -r tag-pair,id-class-value=underline test.html`
+6. **lint with config(default for .htmlhintrc)**: `htmlhint -c .htmlhintrc test.html`
+
 #### In the browser:
 ````html
 <script type="text/javascript" src="htmlhint.js"></script>
