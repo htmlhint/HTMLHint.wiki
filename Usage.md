@@ -30,7 +30,8 @@ If rules is undefined, it will use default ruleset:
     "tag-pair": true,
     "spec-char-escape": true,
     "id-unique": true,
-    "src-not-empty": true
+    "src-not-empty": true,
+    "attr-no-duplication": true
 }
 ````
 
