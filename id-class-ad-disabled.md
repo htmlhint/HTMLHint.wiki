@@ -1,4 +1,4 @@
-Rule ID: `attr-value-not-empty`
+Rule ID: `id-class-ad-disabled`
 
 Id and class can not use ad keyword, it will blocked by adblock software.
 
