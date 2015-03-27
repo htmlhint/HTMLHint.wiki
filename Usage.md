@@ -40,14 +40,14 @@ If rules is undefined, it will use default ruleset:
 var HTMLHint  = require("htmlhint").HTMLHint;
 var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
 ````
-through the CLI:
+Through the CLI:
    
-1. **help**: `htmlhint -h`
+1. **show help**: `htmlhint -h`
 2. **lint file**: `htmlhint test.html`
 3. **lint directory**: `htmlhint test`
-4. **lint cur directory**: `htmlhint`
-5. **spec rule**: `htmlhint -r tag-pair,id-class-value=underline test.html`
-6. **lint with config(default for .htmlhintrc)**: `htmlhint -c .htmlhintrc test.html`
+4. **lint current directory**: `htmlhint`
+5. **load rules from file**: `htmlhint -c .htmlhintrc test.html`
+6. **specify rules** (overrides -c): `htmlhint -r tag-pair,id-class-value=underline test.html`
 
 #### In the browser:
 ````html
