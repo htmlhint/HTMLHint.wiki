@@ -18,7 +18,7 @@
  
 ** Accessibility
 
-  * [[img-alt-require]]
+  * [[alt-require]]
 
 ** Specification
 
