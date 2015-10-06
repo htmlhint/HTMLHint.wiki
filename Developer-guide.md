@@ -19,7 +19,7 @@
 
 5. Run tests
 
-        grunt test
+        grunt dev
 
 6. Build
 
