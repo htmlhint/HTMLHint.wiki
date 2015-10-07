@@ -11,3 +11,8 @@ good:
 bad:
 
     <head><script type="text/javascript" src="test.js"></script></head>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
