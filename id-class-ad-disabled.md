@@ -12,3 +12,8 @@ bad:
 
     <div id="ad-container"></div>
     <div id="ad_container"></div>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
