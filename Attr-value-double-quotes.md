@@ -11,3 +11,8 @@ good:
 bad:
 
     <a href='' title=abc>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
