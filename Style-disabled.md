@@ -8,3 +8,8 @@ bad:
 
     <head><style type="text/css"></style></head>
     <body><style type="text/css"></style></body>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
