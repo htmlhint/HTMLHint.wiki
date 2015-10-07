@@ -15,3 +15,8 @@ bad:
 	   	<img src="space_before_tab.png" />
 
 Tip: github will replace tab to space, read md file to read raw code.
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
