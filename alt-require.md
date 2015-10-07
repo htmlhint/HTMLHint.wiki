@@ -7,10 +7,12 @@ Level: `warning`
 good:
 
     <img src="test.png" alt="test">
+    <input type="image" alt="test">
     
 bad:
 
     <img src="test.png">
+    <input type="image">
 
 config value:
 
