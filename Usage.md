@@ -31,7 +31,8 @@ If rules is undefined, it will use default ruleset:
     "spec-char-escape": true,
     "id-unique": true,
     "src-not-empty": true,
-    "attr-no-duplication": true
+    "attr-no-duplication": true,
+    "title-require": true
 }
 ````
 
