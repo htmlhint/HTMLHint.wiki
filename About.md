@@ -2,7 +2,13 @@
 
 HTMLHint is a Static Code Analysis Tool for HTML, you can use it with IDE or in build system.
 
-[![Build Status](https://travis-ci.org/yaniswang/HTMLHint.png?branch=master)](https://travis-ci.org/yaniswang/HTMLHint) [![NPM version](https://badge.fury.io/js/htmlhint.png)](http://badge.fury.io/js/htmlhint)
+[![Build Status](https://travis-ci.org/yaniswang/HTMLHint.svg)](https://travis-ci.org/yaniswang/HTMLHint)
+[![Coverage Status](https://coveralls.io/repos/yaniswang/HTMLHint/badge.svg?branch=master&service=github)](https://coveralls.io/github/yaniswang/HTMLHint?branch=master)
+[![NPM version](https://img.shields.io/npm/v/htmlhint.svg?style=flat)](https://www.npmjs.com/package/htmlhint)
+[![NPM count](https://img.shields.io/npm/dm/htmlhint.svg?style=flat)](https://www.npmjs.com/package/htmlhint)
+[![NPM count](https://img.shields.io/npm/dt/htmlhint.svg?style=flat)](https://www.npmjs.com/package/htmlhint)
+
+Official Site: [http://htmlhint.com/](http://htmlhint.com/)
 
 License
 ================
@@ -36,6 +42,10 @@ Thanks
 
 * mocha: [https://github.com/visionmedia/mocha](https://github.com/visionmedia/mocha)
 * expect.js: [https://github.com/LearnBoost/expect.js](https://github.com/LearnBoost/expect.js)
-* jscover: [https://github.com/fengmk2/jscover](https://github.com/fengmk2/jscover)
+* istanbul: [https://github.com/gotwarlost/istanbul](https://github.com/gotwarlost/istanbul)
 * Grunt: [http://gruntjs.com/](http://gruntjs.com/)
+* commander.js: [https://github.com/visionmedia/commander.js](https://github.com/visionmedia/commander.js)
+* colors.js: [https://github.com/Marak/colors.js](https://github.com/Marak/colors.js)
+* jshint: [https://github.com/jshint/jshint](https://github.com/jshint/jshint)
+* csslint: [https://github.com/stubbornella/csslint](https://github.com/stubbornella/csslint)
 * GitHub: [https://github.com/](https://github.com/)
