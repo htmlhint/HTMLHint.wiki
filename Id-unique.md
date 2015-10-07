@@ -11,3 +11,8 @@ good:
 bad:
 
     <div id="id1"></div><div id="id1"></div>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
