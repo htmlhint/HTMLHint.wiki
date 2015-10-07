@@ -18,5 +18,6 @@ Tip: github will replace tab to space, read md file to read raw code.
 
 config value:
 
-1. true: enable rule
-2. false: disable rule
+1. space: space mode (only space for indentation)
+2. tab: tab mode (only tab for indentation)
+3. false: disable rule
