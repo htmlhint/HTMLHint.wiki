@@ -11,6 +11,7 @@
   * [[spec-char-escape]]
   * [[id-unique]]
   * [[src-not-empty]]
+  * [[title-require]]
 
 ** Performance
 
