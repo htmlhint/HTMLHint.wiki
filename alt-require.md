@@ -11,3 +11,8 @@ good:
 bad:
 
     <img src="test.png">
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
