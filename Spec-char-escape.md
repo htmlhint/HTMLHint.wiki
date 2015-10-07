@@ -11,3 +11,8 @@ good:
 bad:
 
     <span>aaa>bbb<ccc</span>
+
+config value:
+
+1. true: enable rule
+2. false: disable rule
