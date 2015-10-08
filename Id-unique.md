@@ -1,6 +1,6 @@
 Rule ID: `id-unique`
 
-Id must be unique.
+ID attributes must be unique in the document.
 
 Level: `error`
 
