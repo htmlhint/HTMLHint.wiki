@@ -1,6 +1,6 @@
 Rule ID: `attr-no-duplication`
 
-Attribute name can not been duplication.
+The same attribute can't be specified twice.
 
 Level: `error`
 
