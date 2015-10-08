@@ -5,16 +5,16 @@ Spaces and tabs can not mixed in front of line.
 Level: `warning`
 
 good:
-
-			<img src="tab.png" />
-	          <img src="space.png" />
-    
+```
+   →   →<img src="tab.png" />
+········<img src="space.png" />
+```
 bad:
-
-			 <img src="tab_before_space.png" />
-	   	<img src="space_before_tab.png" />
-
-Tip: github will replace tab to space, read md file to read raw code.
+```
+   →····<img src="tab_before_space.png" />
+····   →<img src="space_before_tab.png" />
+```
+Note: in the examples above, spaces and tabs are represented by `·` and `→`, respectively, to make the difference visible.
 
 config value:
 
