@@ -7,7 +7,9 @@ You can learn how to use HTMLHint here.
         npm install htmlhint -g
         htmlhint -V
         htmlhint --help
-        htmlhint test.html
+        htmlhint www
+        htmlhint www/test.html
+        htmlhint www/**/*.xhtml
 
 2. results
 
