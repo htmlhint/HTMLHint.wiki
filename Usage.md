@@ -10,6 +10,7 @@ You can learn how to use HTMLHint here.
         htmlhint www
         htmlhint www/test.html
         htmlhint www/**/*.xhtml
+        htmlhint www/**/*.{htm,html}
 
 2. results
 
