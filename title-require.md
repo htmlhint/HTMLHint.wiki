@@ -6,11 +6,13 @@ Level: `error`
 
 good:
 
-    <head><title>test</title></head>
+    <html><head><title>test</title></head></html>
 
 bad:
 
-    <head></head>
+    <html><head></head></html>
+    <html><head><title></title></head></html>
+    <html><title></title><head></head></html>
 
 config value:
 
