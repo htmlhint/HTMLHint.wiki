@@ -71,20 +71,44 @@ You can learn how to use HTMLHint here.
 Read more about all rules: [Rules](Rules)
 
 If rules is undefined, it will use default ruleset:
-````json
-{
-    "tagname-lowercase": true,
-    "attr-lowercase": true,
-    "attr-value-double-quotes": true,
-    "doctype-first": true,
-    "tag-pair": true,
-    "spec-char-escape": true,
-    "id-unique": true,
-    "src-not-empty": true,
-    "attr-no-duplication": true,
-    "title-require": true
-}
-````
+
+    {
+        "tagname-lowercase": true,
+        "attr-lowercase": true,
+        "attr-value-double-quotes": true,
+        "doctype-first": true,
+        "tag-pair": true,
+        "spec-char-escape": true,
+        "id-unique": true,
+        "src-not-empty": true,
+        "attr-no-duplication": true,
+        "title-require": true
+    }
+
+
+## Load plugins: load custom rules
+
+`plugins/test-rule.js`
+
+    module.exports = function(HTMLHint) {
+        HTMLHint.addRule({
+            id: 'test-rule',
+            description: 'test rule.',
+            init: function(parser, reporter){
+                var self = this;
+                parser.addListener('tagstart', function(event){
+                    var tagName = event.tagName.toLowerCase();
+                    if(tagName === 'body'){
+                        reporter.warn('Found body.', event.line, event.col, self, event.raw);
+                    }
+                });
+            }
+        });
+    };
+
+Load plugins:
+
+    htmlhint --plugin ./plugins/ --rules test-rule
 
 ## How to report bugs
 
