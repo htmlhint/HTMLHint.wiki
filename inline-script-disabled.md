@@ -7,8 +7,8 @@ Level: `warning`
 bad:
 
     <img src="test.gif" onclick="alert(1);">
-	<img src="javascript:alert(1)">
-	<a href="javascript:alert(1)">test1</a>
+    <img src="javascript:alert(1)">
+    <a href="javascript:alert(1)">test1</a>
 
 config value:
 
