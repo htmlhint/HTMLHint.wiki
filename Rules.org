@@ -26,6 +26,8 @@
   * [[doctype-html5]]
   * [[id-class-value]]
   * [[style-disabled]]
+  * [[inline-style-disabled]]
+  * [[inline-script-disabled]]
   * [[space-tab-mixed-disabled]]
   * [[id-class-ad-disabled]]
   * [[href-abs-or-rel]]
