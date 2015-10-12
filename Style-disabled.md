@@ -1,13 +1,14 @@
-Rule ID: `style-disabled`
+Rule ID: `inline-script-disabled`
 
-Style tag can not be use.
+Inline script cannot be use.
 
 Level: `warning`
 
 bad:
 
-    <head><style type="text/css"></style></head>
-    <body><style type="text/css"></style></body>
+    <img src="test.gif" onclick="alert(1);">
+	<img src="javascript:alert(1)">
+	<a href="javascript:alert(1)">test1</a>
 
 config value:
 
