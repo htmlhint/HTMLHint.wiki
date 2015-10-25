@@ -86,9 +86,9 @@ If rules is undefined, it will use default ruleset:
     }
 
 
-## Load plugins: load custom rules
+## Load custom rules
 
-`plugins/test-rule.js`
+`rules/test-rule.js`
 
     module.exports = function(HTMLHint) {
         HTMLHint.addRule({
@@ -106,9 +106,9 @@ If rules is undefined, it will use default ruleset:
         });
     };
 
-Load plugins:
+Load rules:
 
-    htmlhint --plugin ./plugins/ --rules test-rule
+    htmlhint --rulesdir ./rules/ --rules test-rule
 
 ## How to report bugs
 
