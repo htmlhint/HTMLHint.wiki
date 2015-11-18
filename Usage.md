@@ -72,8 +72,6 @@ Read more about all rules: [Rules](Rules)
 
 If rules is undefined, it will use default ruleset:
 
-`.htmlhintrc`
-
     {
         "tagname-lowercase": true,
         "attr-lowercase": true,
@@ -87,6 +85,18 @@ If rules is undefined, it will use default ruleset:
         "title-require": true
     }
 
+## About `.htmlhintrc`
+
+Your can config the `.htmlhintrc' like this, and place the file in your project root folder:
+
+`.htmlhintrc`
+
+    {
+        "tagname-lowercase": true,
+        "attr-lowercase": true,
+        "attr-value-double-quotes": true,
+        "doctype-first": true
+    }
 
 ## Load custom rules
 
