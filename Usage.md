@@ -72,6 +72,8 @@ Read more about all rules: [Rules](Rules)
 
 If rules is undefined, it will use default ruleset:
 
+`.htmlhintrc`
+
     {
         "tagname-lowercase": true,
         "attr-lowercase": true,
