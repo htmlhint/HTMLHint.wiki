@@ -44,7 +44,7 @@ You can learn how to use HTMLHint here.
         <head>
             ...
 
-## Javascript with node
+## JavaScript with node
 
 1. install
 
@@ -55,7 +55,7 @@ You can learn how to use HTMLHint here.
         var HTMLHint  = require("htmlhint").HTMLHint;
         var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
 
-## Javascript with browser
+## JavaScript with browser
 
 1. Download: [https://raw.github.com/yaniswang/HTMLHint/master/lib/htmlhint.js](https://raw.github.com/yaniswang/HTMLHint/master/lib/htmlhint.js)
 
