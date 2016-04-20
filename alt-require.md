@@ -8,13 +8,13 @@ good:
 
     <img src="test.png" alt="test">
     <input type="image" alt="test">
-    <area shape="circle" coords="180,139,14" href ="test.html" alt="test" />
+    <area shape="circle" coords="180,139,14" href="test.html" alt="test" />
     
 bad:
 
     <img src="test.png">
     <input type="image">
-    <area shape="circle" coords="180,139,14" href ="test.html" />
+    <area shape="circle" coords="180,139,14" href="test.html" />
 
 config value:
 
