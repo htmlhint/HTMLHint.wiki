@@ -87,7 +87,7 @@ If rules is undefined, it will use default ruleset:
 
 ## About `.htmlhintrc`
 
-Your can config the `.htmlhintrc' like this, and place the file in your project root folder:
+You can config the `.htmlhintrc' like this, and place the file in your project root folder:
 
 `.htmlhintrc`
 
