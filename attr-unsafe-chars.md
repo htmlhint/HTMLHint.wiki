@@ -12,7 +12,7 @@ good:
     
 bad:
 
-    <li><a href="https://vimeo.com/album/1951235/video/56931059‎">Sud Web 2012</a></li>
+    <li><a href="https://vimeo.com/album/1951235/video/56931059‎\u0009‎">Sud Web 2012</a></li>
 
 Tip: The unsafe chars is in the tail of the href attribute.
 
