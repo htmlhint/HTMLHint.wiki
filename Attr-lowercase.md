@@ -16,3 +16,4 @@ config value:
 
 1. true: enable rule
 2. false: disable rule
+3. ['viewBox', 'test']: Ignore some attr name
