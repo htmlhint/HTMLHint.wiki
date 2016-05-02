@@ -17,7 +17,7 @@ HTMLHint is released under the MIT license:
 
 > The MIT License
 >
-> Copyright (c) 2014-2015 Yanis Wang \< yanis.wang@gmail.com \>
+> Copyright (c) 2014-2016 Yanis Wang \< yanis.wang@gmail.com \>
 >
 > Permission is hereby granted, free of charge, to any person obtaining a copy
 > of this software and associated documentation files (the "Software"), to deal
@@ -46,6 +46,8 @@ Thanks
 * Grunt: [http://gruntjs.com/](http://gruntjs.com/)
 * commander.js: [https://github.com/visionmedia/commander.js](https://github.com/visionmedia/commander.js)
 * colors.js: [https://github.com/Marak/colors.js](https://github.com/Marak/colors.js)
+* glob: [https://github.com/isaacs/node-glob](https://github.com/isaacs/node-glob)
 * jshint: [https://github.com/jshint/jshint](https://github.com/jshint/jshint)
 * csslint: [https://github.com/stubbornella/csslint](https://github.com/stubbornella/csslint)
+* request: [https://github.com/request/request](https://github.com/request/request)
 * GitHub: [https://github.com/](https://github.com/)
