@@ -19,5 +19,6 @@ Note: in the examples above, spaces and tabs are represented by `·` and `→`, 
 config value:
 
 1. space: space mode (only space for indentation)
-2. tab: tab mode (only tab for indentation)
-3. false: disable rule
+2. space4: space mode and require lenth
+3. tab: tab mode (only tab for indentation)
+4. false: disable rule
