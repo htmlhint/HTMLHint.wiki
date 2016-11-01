@@ -35,5 +35,7 @@
 
 ** Other
 
-  * [[csslint]]
-  * [[jshint]]
+  * [[CSSLint]]
+  * [[StyleLint]]
+  * [[JSHint]]
+  * [[ESLint]]
