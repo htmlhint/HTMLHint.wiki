@@ -1,41 +1,48 @@
-**  Standard
 
-  * [[tagname-lowercase]]
-  * [[attr-lowercase]]
-  * [[attr-value-double-quotes]]
-  * [[attr-value-not-empty]]
-  * [[attr-no-duplication]]
-  * [[doctype-first]]
-  * [[tag-pair]]
-  * [[tag-self-close]]
-  * [[spec-char-escape]]
-  * [[id-unique]]
-  * [[src-not-empty]]
-  * [[title-require]]
+{
 
-** Performance
+  "tagname-lowercase": true,
 
-  * [[head-script-disabled]]
- 
-** Accessibility
+  "attr-lowercase": true,
 
-  * [[alt-require]]
+  "attr-value-double-quotes": true,
 
-** Specification
+  "attr-value-not-empty": false,
 
-  * [[doctype-html5]]
-  * [[id-class-value]]
-  * [[style-disabled]]
-  * [[inline-style-disabled]]
-  * [[inline-script-disabled]]
-  * [[space-tab-mixed-disabled]]
-  * [[id-class-ad-disabled]]
-  * [[href-abs-or-rel]]
-  * [[attr-unsafe-chars]]
+  "attr-no-duplication": true,
 
-** Other
+  "doctype-first": true,
 
-  * [[CSSLint]]
-  * [[StyleLint]]
-  * [[JSHint]]
-  * [[ESLint]]
+  "tag-pair": true,
+
+  "tag-self-close": false,
+
+  "spec-char-escape": true,
+
+  "id-unique": true,
+
+  "src-not-empty": true,
+
+  "title-require": true,
+
+  "alt-require": true,
+
+  "doctype-html5": true,
+
+  "id-class-value": "dash",
+
+  "style-disabled": false,
+
+  "inline-style-disabled": false,
+
+  "inline-script-disabled": false,
+
+  "space-tab-mixed-disabled": "space",
+
+  "id-class-ad-disabled": false,
+
+  "href-abs-or-rel": false,
+
+  "attr-unsafe-chars": true
+
+}
