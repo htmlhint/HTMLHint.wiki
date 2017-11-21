@@ -46,4 +46,5 @@
   "attr-unsafe-chars": true,
 
   "head-script-disabled": true
+
 }
