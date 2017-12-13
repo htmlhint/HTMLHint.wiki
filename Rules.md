@@ -1,4 +1,4 @@
-
+```json
 {
 
   "tagname-lowercase": true,
@@ -48,3 +48,4 @@
   "head-script-disabled": true
 
 }
+```
