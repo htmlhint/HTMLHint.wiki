@@ -1,3 +1,6 @@
+
+## Rule details
+
 Rule ID: `alt-require`
 
 Alt of img must be present and alt of area[href] and input[type=image] must be set value.
