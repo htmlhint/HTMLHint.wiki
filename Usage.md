@@ -63,8 +63,8 @@ You can learn how to use HTMLHint here.
 
 2. Hint your html code:
 
-        <script type="text/javascript" src="htmlhint.js"></script>
-        <script type="text/javascript">
+        <script src="htmlhint.js"></script>
+        <script>
             var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
         </script>
 
