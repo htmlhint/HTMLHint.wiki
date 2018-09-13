@@ -59,7 +59,7 @@ You can learn how to use HTMLHint here.
 
 ## JavaScript with browser
 
-1. Download: [https://raw.github.com/yaniswang/HTMLHint/master/lib/htmlhint.js](https://raw.github.com/yaniswang/HTMLHint/master/lib/htmlhint.js)
+1. Download: [https://raw.github.com/htmlhint/HTMLHint/master/lib/htmlhint.js](https://raw.github.com/htmlhint/HTMLHint/master/lib/htmlhint.js)
 
 2. Hint your html code:
 
@@ -126,4 +126,4 @@ Load rules:
 
 ## How to report bugs
 
-You can create a [new issue](https://github.com/yaniswang/HTMLHint/issues/new) in GitHub and describe your problem or suggestion.
+You can create a [new issue](https://github.com/htmlhint/HTMLHint/issues/new) in GitHub and describe your problem or suggestion.
