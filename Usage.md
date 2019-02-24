@@ -58,14 +58,12 @@ You can learn how to use HTMLHint here.
         var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
 
 ## JavaScript with browser
+Hint your html code:
 
-1. Download: [https://raw.github.com/htmlhint/HTMLHint/master/lib/htmlhint.js](https://raw.github.com/htmlhint/HTMLHint/master/lib/htmlhint.js)
-
-2. Hint your html code:
-
-        <script src="htmlhint.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/htmlhint@latest/dist/htmlhint.js"></script>
         <script>
-            var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
+            var messages = HTMLHint.default.verify('<ul><li></ul>', {'tag-pair': true});
+            console.log(messages)
         </script>
 
 ## About Rules
