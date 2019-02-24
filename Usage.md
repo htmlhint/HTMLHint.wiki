@@ -60,11 +60,16 @@ You can learn how to use HTMLHint here.
 ## JavaScript with browser
 Hint your html code:
 
-        <script src="https://cdn.jsdelivr.net/npm/htmlhint@latest/dist/htmlhint.js"></script>
-        <script>
-            var messages = HTMLHint.default.verify('<ul><li></ul>', {'tag-pair': true});
-            console.log(messages)
-        </script>
+```html
+<script src="https://cdn.jsdelivr.net/npm/htmlhint@latest/dist/htmlhint.js"></script>
+<!-- If you need csslint and jshint -->
+<script src="https://cdn.jsdelivr.net/npm/jshint@2.10.1/dist/jshint.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/csslint@1.0.5/dist/csslint.js"></script>
+<script>
+  let messages = HTMLHint.default.verify('<ul><li></ul>', {'tag-pair': true});
+  console.log(messages)
+</script>
+```
 
 ## About Rules
 
