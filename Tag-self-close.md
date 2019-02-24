@@ -1,16 +1,16 @@
-Rule ID: `tag-self-close`
+Rule ID: `empty-tag-not-self-closed`
     
-The empty tag must closed by self.
+The empty tag should not be closed by self.
 
 Level: `warning`
 
 good:
 
-    <br />
+    <br>
     
 bad:
 
-    <br>
+    <br/>
 
 config value:
 
