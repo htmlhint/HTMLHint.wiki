@@ -7,7 +7,7 @@
   "attr-no-duplication": true,
   "doctype-first": true,
   "tag-pair": true,
-  "empty-tag-self-closed": true,
+  "empty-tag-not-self-closed": true,
   "spec-char-escape": true,
   "id-unique": true,
   "src-not-empty": true,
