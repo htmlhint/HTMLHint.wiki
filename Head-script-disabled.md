@@ -6,11 +6,11 @@ Level: `warning`
 
 good:
 
-    <body><script type="text/javascript" src="test.js"></script></body>
+    <body><script src="test.js"></script></body>
     
 bad:
 
-    <head><script type="text/javascript" src="test.js"></script></head>
+    <head><script src="test.js"></script></head>
 
 config value:
 
