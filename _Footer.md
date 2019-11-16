@@ -1,3 +1,4 @@
+```json
 {
   "tagname-lowercase": true,
   "attr-lowercase": true,
@@ -22,3 +23,4 @@
   "href-abs-or-rel": false,
   "attr-unsafe-chars": true
 }
+```
