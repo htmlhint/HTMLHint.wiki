@@ -10,6 +10,7 @@ The following rules are available to be defined in your configurations.
 |[csslint](../csslint)|Scan css with csslint.|
 |[doctype-first](../doctype-first)|Doctype must be declared first.|
 |[doctype-html5](../doctype-html5)|Invalid doctype. Use: "<!DOCTYPE html>"|
+|[empty-tag-not-self-closed](../empty-tag-not-self-closed)|The empty tag should not be closed by self.|
 |[head-script-disabled](../head-script-disabled)|The <script> tag cannot be used in a <head> tag.|
 |[href-abs-or-rel](../href-abs-or-rel)|An href attribute must be either absolute or relative.|
 |[id-class-ad-disabled](../id-class-ad-disabled)|The id and class attributes cannot use the ad keyword, it will be blocked by adblock software.|
