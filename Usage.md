@@ -56,7 +56,8 @@ cat test.html | htmlhint stdin
 2. Hint your html code:
 
 ```javascript
-var HTMLHint  = require("htmlhint").HTMLHint;
+var HTMLHintClass  = require("htmlhint").HTMLHint;
+var HTMLHint = new HTMLHintClass();
 var messages = HTMLHint.verify('<ul><li></ul>', {'tag-pair': true});
 ```
 
